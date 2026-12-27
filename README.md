@@ -106,19 +106,19 @@ Start the application using the appropriate script defined in `package.json`.
 ## 📸 Application Screenshots
 
 ### 🔐 Login Page
-![Jamvi Kuu Login Page](screenshots/login-page.jpeg)
+![Jamvi Kuu Login](login-page.jpeg)
 
 ### 🏠 Home Dashboard
-![Jamvi Kuu Home](screenshots/home.jpeg)
+![Jamvi Kuu Home](home.jpeg)
 
 ### ⚽ Football Matches
-![Football Matches](screenshots/matches.jpeg)
+![Football Matches](matches.jpeg)
 
 ### 📊 Predictions
-![Match Predictions](screenshots/predictions.jpeg)
+![Predictions](predictions.jpeg)
 
 ### 📱 Mobile Experience
-![Jamvi Kuu Mobile View](screenshots/mobile-view.jpeg)
+![Mobile View](mobile-view.jpeg)
 
 ## 🧭 Project Vision
 
