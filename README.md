@@ -106,32 +106,29 @@ Start the application using the appropriate script defined in `package.json`.
 ## 📸 Application Screenshots
 
 ### 🔐 Login Page
-
-\<p align="center">
-&#x20; \<img src="login-page.jpeg" width="350" alt="Jamvi Kuu Login Page">
-\</p>
+<p align="center">
+  <img src="./login-page.jpeg" width="350" alt="Jamvi Kuu Login">
+</p>
 
 ### 🏠 Home Dashboard
-
-\<p align="center">
-&#x20; \<img src="home.jpeg" width="450" alt="Jamvi Kuu Home">
-\</p>
+<p align="center">
+  <img src="./home.jpeg" width="450" alt="Jamvi Kuu Home">
+</p>
 
 ### ⚽ Football Matches
-
-\<p align="center">   \<img src="matches.jpeg" width="450" alt="Football Matches"> \</p>
+<p align="center">
+  <img src="./matches.jpeg" width="450" alt="Football Matches">
+</p>
 
 ### 📊 Predictions
-
-\<p align="center">
-&#x20; \<img src="predictions.jpeg" width="450" alt="Match Predictions">
-\</p>
+<p align="center">
+  <img src="./predictions.jpeg" width="450" alt="Predictions">
+</p>
 
 ### 📱 Mobile Experience
-
-\<p align="center">
-&#x20; \<img src="mobile-view\.jpeg" width="220" alt="Jamvi Kuu Mobile View">
-\</p>
+<p align="center">
+  <img src="./mobile-view.jpeg" width="220" alt="Mobile View">
+</p>
 
 
 ## 🧭 Project Vision
