@@ -103,9 +103,22 @@ Start the application using the appropriate script defined in `package.json`.
 - Apply appropriate access controls to protected services.
 - Keep dependencies updated and review security advisories.
 
-## 📸 Screenshots & Documentation
+## 📸 Application Screenshots
 
-Screenshots, architecture diagrams, and additional technical documentation can be added here as the project documentation grows.
+### 🔐 Login Page
+![Jamvi Kuu Login Page](screenshots/login-page.jpeg)
+
+### 🏠 Home Dashboard
+![Jamvi Kuu Home](screenshots/home.jpeg)
+
+### ⚽ Football Matches
+![Football Matches](screenshots/matches.jpeg)
+
+### 📊 Predictions
+![Match Predictions](screenshots/predictions.jpeg)
+
+### 📱 Mobile Experience
+![Jamvi Kuu Mobile View](screenshots/mobile-view.jpeg)
 
 ## 🧭 Project Vision
 
