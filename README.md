@@ -1,6 +1,6 @@
-# ⚽ Jamvi Kuu — Backend API
+# ⚽ Jamvi Kuu tips — Backend API
 
-### Intelligent Football Insights • Match Analysis • Digital Services
+### Mobile Intelligent Football Insights • Match Analysis • Digital Services
 
 \<p align="center">   \<strong>Built by SAVIZ TECHNOLOGY\</strong> \</p>
 
@@ -10,9 +10,9 @@
 
 ## 🚀 Overview
 
-**Jamvi Kuu** is a football intelligence and digital services platform designed to support football analysis, match insights, user services, payment workflows, and real-time communication.
+**Jamvi Kuu tips** is a mobile football intelligence and digital services platform designed to support football analysis, match insights, user services, payment workflows, and real-time communication.
 
-This repository contains the backend application responsible for powering the platform's server-side operations and integrating its supporting services.
+This repository contains the backend mobile application responsible for powering the platform's server-side operations and integrating its supporting services.
 
 The goal is to build a reliable, scalable, and maintainable backend that connects football-related intelligence with modern digital experiences.
 
